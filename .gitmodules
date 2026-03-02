@@ -1,0 +1,6 @@
+[submodule "ems"]
+	path = ems
+	url = https://github.com/ross2p/ems.git
+[submodule "patterns"]
+	path = patterns
+	url = https://github.com/ross2p/patterns.git
